@@ -1,0 +1,91 @@
+{
+  "game": {
+    "title": "Motorway Madness",
+    "url": "https://phone-test.m2-motorway.pages.dev/play/?phone=1",
+    "developer": "Usman Haider (@usmannow)",
+    "official_url": "https://playm2motorway.com",
+    "copyright": "2026",
+    "status": "VERIFIED"
+  },
+  "engine": {
+    "renderer": "Three.js",
+    "webgl_version": 2,
+    "ui_framework": "HTML/CSS overlay (no Three.js UI)",
+    "color_spaces": ["srgb", "srgb-linear", "linear"],
+    "confidence": "VERIFIED"
+  },
+  "loading": {
+    "bootstrap": "/play/assets/start-4b73b96352.js",
+    "encryption": {
+      "algorithm": "AES-GCM",
+      "compression": "gzip",
+      "key_derivation": "SHA-256(hostname+salt) -> W-table lookup -> XOR with SHA-256(salt+hostname)",
+      "salt": "07dc608f821df782",
+      "hostname_for_key": "m2-motorway.pages.dev",
+      "key_prefix": "00067b01a541"
+    },
+    "game_core": "/play/assets/53a447e0038742e7.m2d",
+    "confidence": "VERIFIED"
+  },
+  "resources": {
+    "html": "/play/?phone=1",
+    "manifest": "/play/manifest.webmanifest",
+    "css": "/play/assets/game-wcxXX-3V.css",
+    "bootstrap_js": "/play/assets/start-4b73b96352.js",
+    "terrain_worker": "/play/assets/terrainWorker-U0VBOJTf.js",
+    "game_core_encrypted": "/play/assets/53a447e0038742e7.m2d",
+    "route_data": "/play/map/route.json",
+    "terrain_dem": "/play/map/height.dem",
+    "plant_atlas_image": "/play/tex/plants.webp",
+    "plant_atlas_data": "/play/tex/plants.json",
+    "icons": {
+      "32": "/play/icon-32.png",
+      "192": "/play/icon-192.png",
+      "512": "/play/icon-512.png"
+    },
+    "thumbnail": "/play/thumbnail.jpg"
+  },
+  "route": {
+    "points": 5574,
+    "spacing_m": 10,
+    "segments": 6,
+    "segment_names": ["lahore", "chenab", "jhelum", "saltrange", "potohar", "islamabad"],
+    "rivers": 4,
+    "river_names": ["Ravi", "Chenab", "Jhelum", "Soan"],
+    "lake": 1,
+    "grid": {
+      "x0": -19968,
+      "z0": -46752,
+      "nx": 1106,
+      "nz": 2220,
+      "G": 24,
+      "base": 100,
+      "scale": 40
+    }
+  },
+  "terrain": {
+    "heightmap": {
+      "format": "int16 big-endian",
+      "dimensions": [1106, 2220],
+      "bytes": 4910640,
+      "world_cell_size_m": 24
+    },
+    "confidence": "VERIFIED"
+  },
+  "vegetation": {
+    "atlas_image": "/play/tex/plants.webp",
+    "atlas_data": "/play/tex/plants.json",
+    "card_types": ["euc", "aca", "scr", "gra", "ree"],
+    "far_lod": ["euc", "aca", "scr"],
+    "confidence": "VERIFIED"
+  },
+  "unknown": {
+    "vehicle_m2d_base_path": "UNKNOWN (fetch(`m/${code}.m2d`))",
+    "vehicle_codes": ["2", "8f", "8", "25d", "39", "f7", "fa", "4", "f", "3c9"],
+    "ground_textures": "UNKNOWN exact filenames (/play/tex/<name>_a.jpg + _n.jpg pattern)",
+    "vehicle_thumbnails": "UNKNOWN",
+    "physics_constants": "UNKNOWN (encrypted)",
+    "traffic_ai": "UNKNOWN (encrypted)",
+    "lod_thresholds": "UNKNOWN (encrypted)"
+  }
+}

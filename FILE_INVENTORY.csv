@@ -1,0 +1,25 @@
+path,resource_url,type,size_bytes,status,notes
+index.html,https://phone-test.m2-motorway.pages.dev/play/?phone=1,HTML,1737,VERIFIED saved,Canvas #c + #ui shell
+manifest.webmanifest,/play/manifest.webmanifest,JSON,451,VERIFIED saved,PWA manifest
+game-wcxXX-3V.css,/play/assets/game-wcxXX-3V.css,CSS,43668,VERIFIED saved,Full UI styling
+start-4b73b96352.js,/play/assets/start-4b73b96352.js,JS,1907,VERIFIED saved,Bootstrapper: hostname check + AES-GCM decrypt
+53a447e0038742e7.m2d,/play/assets/53a447e0038742e7.m2d,Binary encrypted,512140,VERIFIED saved,Game core: AES-GCM + gzip JS (encrypted on disk; decrypted output game_source.js readable with m2-motorway.pages.dev key)
+terrainWorker-U0VBOJTf.js,/play/assets/terrainWorker-U0VBOJTf.js,JS,13958,VERIFIED saved,Terrain web worker
+route.json,/play/map/route.json,JSON,159657,VERIFIED saved,5574 route points + segments + rivers + lake + grid (verified: exactly 5574 x/y/z points)
+height.dem,/play/map/height.dem,Binary int16 DEM,4910640,VERIFIED saved,1106×2220 big-endian heightmap (verified: 4,910,640 bytes = 1106×2220×2; endianness confirmed big-endian)
+plants.webp,/play/tex/plants.webp,WEBP image,2914804,VERIFIED saved,Plant texture atlas (verified: 2,914,804 bytes)
+plants.json,/play/tex/plants.json,JSON,2064,VERIFIED saved,Plant atlas card UVs and geometry (verified: fetched from /play/tex/plants.json)
+icon-32.png,/play/icon-32.png,PNG,1846,VERIFIED saved,App icon
+icon-192.png,/play/icon-192.png,PNG,17432,VERIFIED saved,App icon
+icon-512.png,/play/icon-512.png,PNG,51108,VERIFIED saved,App icon
+thumbnail.jpg,/play/thumbnail.jpg,JPEG,172259,VERIFIED saved,OG/social image
+route_points.csv,/outputs/route_points.csv,CSV,5574×4,VERIFIED saved,5574 route points (x,y,z); exported from parsed route.json
+route_segments.csv,/outputs/route_segments.csv,CSV,6 rows,VERIFIED saved,6 named road segments with km ranges and offsets
+route_rivers.csv,/outputs/route_rivers.csv,CSV,4 rows,VERIFIED saved,4 rivers (Ravi, Chenab, Jhelum, Soan) with positions and dimensions
+elevation_grid.csv,/outputs/elevation_grid.csv,CSV,1106×2220,VERIFIED saved,int16 big-endian heightmap values (verified: 4,910,640 bytes exact match)
+terrain_grid.json,/outputs/terrain_grid.json,JSON,verified,VERIFIED saved,Grid metadata: x0=-19968, z0=-46752, nx=1106, nz=2220, G=24, base=100, scale=40
+route_lake.json,/outputs/route_lake.json,JSON,verified,VERIFIED saved,Lake: center (-2055.65,-33676.52), radius 629.60, level 606.15
+game_source.js,/outputs/VERIFIED_decrypted_source.txt,JS,1424938,VERIFIED decrypted,Three.js game core; hostname-bound key: only decrypts with m2-motorway.pages.dev host
+VEHICLE_M2D_FILES,UNKNOWN base path,Binary encrypted,UNKNOWN,UNKNOWN,fetch(`m/${code}.m2d`); codes: 2/8f/8/25d/39/f7/fa/4/f/3c9 — base path unconfirmed (404s tried)
+GROUND_TEXTURES,UNKNOWN exact names,Images,UNKNOWN,UNKNOWN,/play/tex/<name>_a.jpg and _n.jpg patterns; names from source array include asphalt/grass/dirt/rock/asphalt/gravel/concrete/rock2; exact filenames unconfirmed (fetch attempts returned 404)
+VEHICLE_THUMBNAILS,UNKNOWN,Images,UNKNOWN,UNKNOWN,Referenced in car selector UI; URLs not extractable from static inspection
